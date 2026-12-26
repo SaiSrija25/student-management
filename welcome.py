@@ -1,1 +1,1 @@
-print("Welcome from main updated")
+print("Welcome to Student Management System")
