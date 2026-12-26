@@ -5,4 +5,3 @@ class Student:
 
     def info(self):
         return f"{self.roll_no}: {self.name}"
-# v2 note
